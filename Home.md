@@ -2,7 +2,7 @@ Welcome to our arduino project, we are Quim Morató and Alba Abad. Here we are g
 
 The project is divided into the following phases. First, the phase of inspiration, ideation  and implementation.
 
-INDEX
+## INDEX
+**Inspiration**
 
-#**Inspiration**
-##* Project ideas
+* Project ideas
