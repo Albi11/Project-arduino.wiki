@@ -1,7 +1,6 @@
 1) Hàmster.
 Hamster’s boxes usually have a roulette. When hamsters are running in this object, they are creating kinetic energy, that can be transform to electric energy. When the energy is the one required, the dispenser will be opened and hamster will eat.
 
-
 2) Commodity chain
 Simulate a commodity chain of some product (can be a liquid, food…) that it’s introduced in a container. 
 Make a conveyer belt that is on continuous movement, every “x” time this is stop and a kind of container introduce the exactly quantity to the boxes that are running on the conveyer belt.
@@ -13,12 +12,10 @@ Touching a pillow in a certain point, is starting to do a vibration, producing a
 Product integrated on the bathroom to control our showers. It consist on a product that helps you at the shower.  Count the time you gonna spend having a shower and detects if there’s too much steam at the bathroom showing a light.
 For example: A girl has to be in 10 minutes at a meeting, she has 5 minutes to have a shower. She will put 5 minutes on the counter and this product is gona be warning her telling what time is resting (with a sound).
 
-
 5) Children fears 
 It’s a light that:
 * when a baby is going to sleep and he doesn’t like darkness, this lamp lights up when detects slow light.  
 * turn the lamp over his own body every “x” time.
-
 
 6)  Automatic water sprayer
 It is an object which objective is to mess with your friends. It works this way. First, stick it to a wall or next to a door and switch it on. Then you only need to wait until your prey falls into your trap, thanks to the movement sensor integrated.
