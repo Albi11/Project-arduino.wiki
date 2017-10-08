@@ -1,0 +1,3 @@
+Welcome to arduino project, we are Quim Morató and Alba Abad. Here we are going to introduce all the information and the research of the project.
+
+The project is divided into the following phases. First, the phase of inspiration, ideation  and implementation.
