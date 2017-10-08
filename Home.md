@@ -5,4 +5,4 @@ The project is divided into the following phases. First, the phase of inspiratio
 ## INDEX
 **Inspiration**
 
-* Project ideas
+* [Project ideas](https://github.com/Albi11/Project-arduino/wiki/Project-Ideas)Project ideas
