@@ -1,3 +1,0 @@
-#INDEX
-**##Inspiration**
-* Project ideas
