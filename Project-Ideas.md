@@ -29,3 +29,15 @@ A similar device but in this case, this one will perform the same situation in a
 
 9)  e-MAIL warning.
 A friendly device that will find a place in your desktop for sure. This little figurine will advertise you in case you receive an e-mail. Its main advantage is that instead of all the rest of  devices that could warn you from the virtual world, this one can do it from the physical one, really useful if you don’t want to be waiting looking the screen of your mobile phone or PC.
+
+10) Intelligent WC
+Our mums are always annoyed about having to push down the wc cap, we want to instal a system that giving some time could go down slowly.
+
+11) Children's pen/pencil
+We want to help childrens while writing, make a pen or a pencil which shows where to pick it, how many pressure apply to the paper and how softly the pen is. We can think about other aspects to the objective: help children to a correct write.
+
+12) An electronic chess game
+A chess game with no physical  pieces to play anywhere you want comfortably with your friends.
+
+13) Help children to study/homework
+An interactive device used to give children an extra motivation to carry out their homework. To take care of the interface the kid will have to feed it by doing the chores designed by his or her parents.
