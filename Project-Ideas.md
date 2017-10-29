@@ -1,7 +1,7 @@
 **1) Hàmster.**
 Hamster’s boxes usually have a roulette. When hamsters are running in this object, they are creating kinetic energy, that can be transform to electric energy. When the energy is the one required, the dispenser will be opened and hamster will eat.
 
-2) Commodity chain.
+**2) Commodity chain.**
 Simulate a commodity chain of some product (can be a liquid, food…) that it’s introduced in a container. 
 Make a conveyer belt that is on continuous movement, every “x” time this is stop and a kind of container introduce the exactly quantity to the boxes that are running on the conveyer belt.
 
