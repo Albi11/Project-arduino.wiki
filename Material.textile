@@ -1,8 +1,9 @@
 **Arduino Material**
-- Leds RGB reference: WS2812B
-- Arduino nano
-- Cable arduino to computer
-- Sensors
+
+* Leds RGB reference: WS2812B
+* Arduino nano
+* Cable arduino to computer
+* Sensors
 
 
 **Prototype Material**
