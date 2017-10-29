@@ -41,3 +41,17 @@ A chess game with no physical  pieces to play anywhere you want comfortably with
 
 13) Help children to study/homework.
 An interactive device used to give children an extra motivation to carry out their homework. To take care of the interface the kid will have to feed it by doing the chores designed by his or her parents.
+
+14) Detector smell.
+Detection system of bad smell of the feet. It is installed under the sofa and if it smells bad it expulse a good perfume.
+
+15) Martial Arts Waistcoat.
+Waistcoat that detects the place and the force of the kick.
+
+16) Camera Slider.
+System for sliding a photo camera for moving videos.
+
+17) Flip-up alarm clock.
+Rectangular alarm clock. If you support it on one side, the alarm remains deactivated. If you turn it, the alarm is armed to sound at the designated time.
+
+18) 
