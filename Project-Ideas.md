@@ -26,6 +26,7 @@ Voice assistant destinated to elder people who need help in a concrete moment bu
 Two options:
 A device really similar to autonomous vacuums, the main difference consists in that this device cleans by scouring instead of vacuuming.
 A similar device but in this case, this one will perform the same situation in a different element. It is destined for swimming pools, to clean its surface.
+
 
 **9)  e-MAIL warning.**
 A friendly device that will find a place in your desktop for sure. This little figurine will advertise you in case you receive an e-mail. Its main advantage is that instead of all the rest of  devices that could warn you from the virtual world, this one can do it from the physical one, really useful if you don’t want to be waiting looking the screen of your mobile phone or PC.
