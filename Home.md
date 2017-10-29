@@ -6,3 +6,4 @@ The project is divided into the following phases. First, the phase of inspiratio
 **Inspiration**
 
 * [Project ideas](https://github.com/Albi11/Project-arduino/wiki/Project-Ideas)
+* [Description project] 
