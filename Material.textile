@@ -18,9 +18,9 @@
 * Potenciometer1
 !https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro1.jpg!
 
-*Potenciometer2
+* Potenciometer2
 !https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro2.jpg!
 
-*Button
+* Button
 !https://github.com/Albi11/Project-arduino/blob/master/fotos/boton.jpg!
 
