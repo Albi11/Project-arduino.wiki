@@ -14,7 +14,7 @@ The project is divided into the following phases. First, the phase of inspiratio
 
 * [Sketches](https://github.com/Albi11/Project-arduino/wiki/Sketches)
 * Videos 
-* [https://github.com/Albi11/Project-arduino/wiki/Insights](Insights)
+* [Insights](https://github.com/Albi11/Project-arduino/wiki/Insights)
 * [Materials](https://github.com/Albi11/Project-arduino/wiki/Material)
 * Flowchart
 * Code tests
