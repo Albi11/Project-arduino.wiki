@@ -12,7 +12,7 @@ The project is divided into the following phases. First, the phase of inspiratio
 ***
 **IDEATION**
 
-* Sketches
+* [Sketches](https://github.com/Albi11/Project-arduino/wiki/Sketches)
 * Videos 
 * [Materials](https://github.com/Albi11/Project-arduino/wiki/Material)
 * Flowchart
