@@ -1,0 +1,1 @@
+We've done a huge research of many forms and geometries and finally we've decided to create a shape like this:
