@@ -13,10 +13,10 @@ We want to give a different interaction between the user and the lamp, something
 
 
 FUNCTIONS SUM UP:
-- Turn on: Just passing the hand throught the lamp, you switch the light on
-- Turn down: press the top
-- Regulates the light automatically according to the light outside
-- Choose the colour of the leds
+- Turn on
+- Turn down
+- Intensity of light
+- Colour leds
 - Choose which part do you need
 
 
