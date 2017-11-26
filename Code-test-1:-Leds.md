@@ -1,3 +1,4 @@
+
 To start working with Neopixels we have to download a library from Adafruit and here he have an small explanation to understand the code that we import:
 
 
