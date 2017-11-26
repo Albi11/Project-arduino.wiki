@@ -3,12 +3,34 @@
 
 1. Arduino Uno
 
+Is a microcontroller board, a platform based on hardware and software. It's been thought for artists, designers and everyone who is interested in the creation of interactive objects or environments. It has different inputs and outputs that can be analog or digital, depending on the elements we want to incorporate.
 
-2. Placa board
+_We use the Arduino Uno as our basic element where we start to put elements and and where we control every element, it's where we send the code we've create._
+
+2. Breadboard
+
+Is the construction base for prototyping of electronics. It is useful for the creation of temporary prototypes and experimenting with circuit design.
+
+_In our project is the construction where we conect the elements with the jumpers to the arduino._
+
+3. Cable arduino to computer (USB cable type A/B)
+
+To connect Arduino Uno or any board with the USB female A port of your computer. 
+Cable lenght is approximately 178cm. 
+
+_It's use to charge the program code into the arduino_
 
 
-3. Cable arduino to computer
+4. Jumpers
 
+Jumper wires are used for making connections between items on your breadboard and your Arduino’s header pins. Use them to wire up all your circuits.
+
+_We use them to conect the elements between arduino and the Breadboard._
+
+5. Resistences
+
+A resistance is an element that in an electric circuit causes an impediment with the circulation of the electrons.
+_In our project we will use them for the Neopixels Leds (400Ω) and also for both Softspots where a resistance is required._
 
 4. Distance sensor
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/distancia%20esquema.png!
