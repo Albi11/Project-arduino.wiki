@@ -16,7 +16,7 @@ The project is divided into the following phases where you can see all the proce
 **IDEATION**
 
 * [Sketches](https://github.com/Albi11/Project-arduino/wiki/Sketches)
-* Videos 
+* [Testing shapes](https://github.com/Albi11/Project-arduino/wiki/Testing-shapes)
 * [Insights](https://github.com/Albi11/Project-arduino/wiki/Insights)
 * [Idea](https://github.com/Albi11/Project-arduino/wiki/Idea)
 * [Materials](https://github.com/Albi11/Project-arduino/wiki/Material)
