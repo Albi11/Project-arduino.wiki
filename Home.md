@@ -8,19 +8,19 @@ The project is divided into the following phases where you can see all the proce
 ## INDEX
 **INSPIRATION**
 
-* [Project ideas](https://github.com/Albi11/Project-arduino/wiki/Project-Ideas)
-* [Description project](https://github.com/Albi11/Project-arduino/wiki/Description-project)
+[Project ideas](https://github.com/Albi11/Project-arduino/wiki/Project-Ideas)
+[Description project](https://github.com/Albi11/Project-arduino/wiki/Description-project)
 
 
 ***
 **IDEATION**
 
-* [Sketches](https://github.com/Albi11/Project-arduino/wiki/Sketches)
-* [Testing shapes](https://github.com/Albi11/Project-arduino/wiki/Testing-shapes)
-* [Insights](https://github.com/Albi11/Project-arduino/wiki/Insights)
-* [Idea](https://github.com/Albi11/Project-arduino/wiki/Idea)
-* [Materials](https://github.com/Albi11/Project-arduino/wiki/Material)
-* Flowchart
-* Code tests
+[Sketches](https://github.com/Albi11/Project-arduino/wiki/Sketches)
+[Testing shapes](https://github.com/Albi11/Project-arduino/wiki/Testing-shapes)
+[Insights](https://github.com/Albi11/Project-arduino/wiki/Insights)
+[Idea](https://github.com/Albi11/Project-arduino/wiki/Idea)
+[Materials](https://github.com/Albi11/Project-arduino/wiki/Material)
+Flowchart
+Code tests
 ***
 **IMPLEMENTATION**
