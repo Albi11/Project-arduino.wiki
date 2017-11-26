@@ -1,10 +1,10 @@
 **Arduino Material**
 
 
-1. Arduino Uno
-
++1. Arduino Uno+
 Is a microcontroller board, a platform based on hardware and software. It's been thought for artists, designers and everyone who is interested in the creation of interactive objects or environments. It has different inputs and outputs that can be analog or digital, depending on the elements we want to incorporate.
 
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/arduino.jpg!
 _We use the Arduino Uno as our basic element where we start to put elements and and where we control every element, it's where we send the code we've create._
 
 2. Breadboard
