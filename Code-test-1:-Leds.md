@@ -6,11 +6,11 @@ To start working with Neopixels we have to download a library from Adafruit and 
 All NeoPixel sketches begin by including the header file
 
 
-```java
-#define PIN            6
+
+``#define PIN            6
 int i;
 #define NUMPIXELS      6
-Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);
+Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);``
 
 The first line assigns a number to the symbol “PIN” for later reference. 
 
