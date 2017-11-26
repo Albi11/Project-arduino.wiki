@@ -1,26 +1,26 @@
 **Arduino Material**
 
 1. Leds RGB reference: WS2812B
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/leds.jpg!
+!https://github.com/Albi11/Project-arduino/blob/master/circuitos/leds%20esquema.png!
 
 2. Arduino Uno
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/arduino.jpg!
+
 
 3. Placa board
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/placa%20board.jpeg!
+
 
 4. Cable arduino to computer
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/cable.JPG!
+
 
 5. Distance sensor
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/sesnor%20distancia.jpg!
+!https://github.com/Albi11/Project-arduino/blob/master/circuitos/distancia%20esquema.png!
 
 6. Potenciometer1
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro1.jpg!
+!https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20esquema.png!
 
 7. Potenciometer2
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro2.jpg!
+!https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20lineal%20esquema.png!
 
 8. Button
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/boton.jpg!
+
 
