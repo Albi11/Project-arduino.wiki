@@ -2,7 +2,9 @@ To start working with Neopixels we have to download a library from Adafruit and 
 
 
 
-````java#include <Adafruit_NeoPixel.h>``
+````java
+#include <Adafruit_NeoPixel.h>
+````
 
 All NeoPixel sketches begin by including the header file
 
@@ -15,9 +17,9 @@ Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ80
 
 The first line assigns a number to the symbol “PIN” for later reference. 
 The last line declares a NeoPixel object. We’ll refer to this by name later to control the strip of pixels. There are three parameters or arguments in parenthesis:
-*The number of sequential NeoPixels in the strip. 
-*The pin number to which the NeoPixel strip (or other device) is connected.
-*A value indicating the type of NeoPixels that are connected.
+* The number of sequential NeoPixels in the strip. 
+* The pin number to which the NeoPixel strip (or other device) is connected.
+* A value indicating the type of NeoPixels that are connected.
 
 
 
@@ -50,10 +52,10 @@ void loop() {
   }
 }
 ````
-setPixelColor() does not have an immediate effect on the LEDs. To “push” the color data to the strip, call show().
+setPixelColor() does not have an immediate effect on the LEDs. To “push” the color data to the strip, call show().  
 
 
-Here we can see two different codes where we started to change Adafruit library example:
+Here we can see two different codes where we started to change Adafruit library sample:
 
 This code change the colour of the leds with a button but a random colour.
 ````java
