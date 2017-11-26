@@ -1,8 +1,8 @@
-To start working with Neopixels we have to download a library from Adafruit and understand the code:
+To start working with Neopixels we have to download a library from Adafruit and here he have an small explanation to understand the code that we import:
 
 
 
-``#include <Adafruit_NeoPixel.h>``
+````java#include <Adafruit_NeoPixel.h>``
 
 All NeoPixel sketches begin by including the header file
 
@@ -50,4 +50,7 @@ void loop() {
   }
 }
 ````
-setPixelColor() does not have an immediate effect on the LEDs. To “push” the color data to the strip, call show():
+setPixelColor() does not have an immediate effect on the LEDs. To “push” the color data to the strip, call show().
+
+
+
