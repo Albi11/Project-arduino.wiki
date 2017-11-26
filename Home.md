@@ -1,9 +1,10 @@
 Welcome to our arduino project!!
 
 We are **Quim Morató and Alba Abad**, engineering students at Elisava University. Here we are going to introduce all the information and the research of our project.
-The objective of the challange is to create a product with Arduino that has an interaction with the user. We present NOWA, an **intuitive and different lamp** that you can build easily.
+The objective of the challange is to create a product with Arduino that has an interaction with the user. We present NOWA, an **intuitive, different and useful lamp**.
 
-The project is divided into the following phases:
+The project is divided into the following phases where you can see all the process we've been following:
+
 ## INDEX
 **INSPIRATION**
 
