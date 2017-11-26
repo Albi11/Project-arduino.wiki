@@ -9,4 +9,5 @@ We ask for four-five people if they could answer the following questions with ea
 - How about changing it colour?
 - How would you turn it down?
 
+![](https://github.com/Albi11/Project-arduino/blob/master/shapes.jpg)
 
