@@ -8,11 +8,11 @@ All NeoPixel sketches begin by including the header file
 
 
 
-``#define PIN            6
+````java#define PIN            6
 int i;
 #define NUMPIXELS      6
 Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);
-``
+
 
 The first line assigns a number to the symbol “PIN” for later reference. 
 The last line declares a NeoPixel object. We’ll refer to this by name later to control the strip of pixels. There are three parameters or arguments in parenthesis:
