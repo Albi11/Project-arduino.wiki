@@ -42,7 +42,7 @@ _In our project we will use them for the Neopixels Leds (470Ω aproximately) and
 
 
 
-4.+Proximity sensor+
+4. +Proximity sensor+
 A proximity sensor is a sensor able to detect the presence of nearby objects without any physical contact.
 A proximity sensor often emits an electromagnetic field or a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal. 
 
@@ -50,7 +50,7 @@ A proximity sensor often emits an electromagnetic field or a beam of electromagn
 _Diagram to conect it._
 _We use the proximity sensor to control the brigthness of our leds._
 
-
+"Reference:"https://github.com/Albi11/Project-arduino/blob/master/fotos/sesnor%20distancia.jpg
 
 
 5. +Potentiometer+
@@ -64,7 +64,7 @@ Reference:
 
 
 
-6.+Softpot+
+6. +Softpot+
 The membrane potentiometer or Softpot is a type of variable resistance  with a thin and flexible form. It has a pressure-sensitive part where depending on where it is pressed, the resistence varies. We recieve values from 0 to 1023.
 
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20lineal%20esquema.png!
