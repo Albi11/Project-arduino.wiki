@@ -1,3 +1,4 @@
+OBJECTIVE: CHANGE THE COLOUR WITH A POT 
 
 ![](https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20esquema.png)
 
@@ -42,7 +43,7 @@ Serial.print(brillo);
 ````
 
 
-We also did the code with Neopixels in this case with intervals
+We also did the code with Neopixels in this case with intervals without map function to see the difference.
 
 ````java
 // NeoPixel Ring simple sketch (c) 2013 Shae Erisson
@@ -111,7 +112,7 @@ int valor=analogRead(potenciometro);
 }
 ````
 
-The final code we've 
+The final code we want to introduce to the final one is with map, here we see how turning the pot, the color change also, we've donde three _Val_ corresponding to each colour we've chose.
 
 ````java
 // NeoPixel Ring simple sketch (c) 2013 Shae Erisson
