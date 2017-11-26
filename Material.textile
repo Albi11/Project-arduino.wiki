@@ -50,7 +50,7 @@ A proximity sensor often emits an electromagnetic field or a beam of electromagn
 _Diagram to conect it._
 _We use the proximity sensor to control the brigthness of our leds._
 
-Reference: https://github.com/Albi11/Project-arduino/blob/master/fotos/sesnor%20distancia.jpg
+
 
 
 5. +Potentiometer+
