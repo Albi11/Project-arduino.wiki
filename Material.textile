@@ -9,6 +9,8 @@ _We use the Arduino Uno as our basic element where we start to put elements and 
 
 
 
+
+
 2. +Breadboard+
 Is the construction base for prototyping of electronics. It is useful for the creation of temporary prototypes and experimenting with circuit design.
 
@@ -23,6 +25,8 @@ Cable lenght is approximately 178cm.
 
 !https://github.com/Albi11/Project-arduino/blob/master/fotos/cable.JPG!
 _It's use to charge the program code into the arduino_
+
+
 
 
 
