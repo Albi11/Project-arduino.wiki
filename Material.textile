@@ -30,7 +30,7 @@ _We use them to conect the elements between arduino and the Breadboard._
 5. Resistences
 
 A resistance is an element that in an electric circuit causes an impediment with the circulation of the electrons.
-_In our project we will use them for the Neopixels Leds (400Ω) and also for both Softspots where a resistance is required._
+_In our project we will use them for the Neopixels Leds (470Ω aproximately) and also for both Softspots (10kΩ) where a resistance is required._
 
 4. Distance sensor
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/distancia%20esquema.png!
