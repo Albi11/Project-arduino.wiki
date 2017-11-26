@@ -28,7 +28,7 @@ The project is divided into the following phases where you can see all the proce
 
 Flowchart
 
-Code tests
+[Code tests](https://github.com/Albi11/Project-arduino/wiki/Code-tests)
 
 ***
 **IMPLEMENTATION**
