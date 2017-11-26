@@ -23,7 +23,7 @@ _In our project is the construction where we conect the elements with the jumper
 To connect Arduino Uno or any board with the USB female A port of your computer. 
 Cable lenght is approximately 178cm. 
 
-_It's use to charge the program code into the arduino_
+_It's used to charge the program code into the arduino_
 
 !https://github.com/Albi11/Project-arduino/blob/master/fotos/cable.JPG!
 
@@ -34,6 +34,7 @@ _It's use to charge the program code into the arduino_
 
 4. +Jumpers+
 Jumper wires are used for making connections between items on your breadboard and your Arduino’s header pins. Use them to wire up all your circuits.
+
 _We use them to conect the elements between arduino and the Breadboard._
 
 !https://github.com/Albi11/Project-arduino/blob/master/fotos/jumpers.jpg!
@@ -44,8 +45,10 @@ _We use them to conect the elements between arduino and the Breadboard._
 5. +Resistences+
 A resistance is an element that in an electric circuit causes an impediment with the circulation of the electrons.
 
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/resistencia.jpg!
 _In our project we will use them for the Neopixels Leds (470Ω aproximately) and also for both Softspots (10kΩ) where a resistance is required._
+
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/resistencia.jpg!
+
 
 
 
