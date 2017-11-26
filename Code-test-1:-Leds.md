@@ -7,7 +7,7 @@ To start working with Neopixels we have to download a library from Adafruit and 
 All NeoPixel sketches begin by including the header file
 
 
-````
+````java
 #define PIN            6
 #define NUMPIXELS      6
 Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);
@@ -21,7 +21,7 @@ The last line declares a NeoPixel object. We’ll refer to this by name later to
 
 
 
-````
+````java
 void setup() {
 #if defined (__AVR_ATtiny85__)
   if (F_CPU == 16000000) clock_prescale_set(clock_div_1);
@@ -32,7 +32,8 @@ void setup() {
 ````
 
 Then, in the setup() function, call begin() to prepare the data pin for NeoPixel output.
-````
+
+````java
 void loop() {
 
   // For a set of NeoPixels the first NeoPixel is 0, second is 1, all the way up to the count of pixels minus one.
