@@ -1,39 +1,55 @@
 **Arduino Material**
 
 
-+1. Arduino Uno+
+1. +Arduino Uno+
 Is a microcontroller board, a platform based on hardware and software. It's been thought for artists, designers and everyone who is interested in the creation of interactive objects or environments. It has different inputs and outputs that can be analog or digital, depending on the elements we want to incorporate.
 
 !https://github.com/Albi11/Project-arduino/blob/master/fotos/arduino.jpg!
 _We use the Arduino Uno as our basic element where we start to put elements and and where we control every element, it's where we send the code we've create._
 
-2. Breadboard
 
+
+2. +Breadboard+
 Is the construction base for prototyping of electronics. It is useful for the creation of temporary prototypes and experimenting with circuit design.
 
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/placa%20board.jpeg!
 _In our project is the construction where we conect the elements with the jumpers to the arduino._
 
-3. Cable arduino to computer (USB cable type A/B)
 
+
+3. +Cable arduino to computer (USB cable type A/B)+
 To connect Arduino Uno or any board with the USB female A port of your computer. 
 Cable lenght is approximately 178cm. 
 
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/cable.JPG!
 _It's use to charge the program code into the arduino_
 
 
-4. Jumpers
 
+4. +Jumpers+
 Jumper wires are used for making connections between items on your breadboard and your Arduino’s header pins. Use them to wire up all your circuits.
+
 
 _We use them to conect the elements between arduino and the Breadboard._
 
-5. Resistences
 
+
+5. Resistences
 A resistance is an element that in an electric circuit causes an impediment with the circulation of the electrons.
+
+
 _In our project we will use them for the Neopixels Leds (470Ω aproximately) and also for both Softspots (10kΩ) where a resistance is required._
 
-4. Distance sensor
+
+
+4.+Proximity sensor+
+A proximity sensor is a sensor able to detect the presence of nearby objects without any physical contact.
+A proximity sensor often emits an electromagnetic field or a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal. 
+
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/distancia%20esquema.png!
+_We use the proximity sensor to control the brigthness of our leds._
+
+
 
 5. Potentiometer
 
