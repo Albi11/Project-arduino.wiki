@@ -1,6 +1,6 @@
 ![](https://github.com/Albi11/Project-arduino/blob/master/circuitos/leds%20esquema.png)
 
-_This is how we connect the leds at the arduino._
+_Connection diagram: This is how we connect the leds at the arduino._
 
 To start working with Neopixels we have to download a library from Adafruit and here he have an small explanation to understand the code that we import:
 
