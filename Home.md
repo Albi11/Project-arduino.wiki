@@ -24,7 +24,7 @@ The project is divided into the following phases where you can see all the proce
 
 [Idea](https://github.com/Albi11/Project-arduino/wiki/Idea)
 
-[Components](https://github.com/Albi11/Project-arduino/wiki/Material)
+[Components](https://github.com/Albi11/Project-arduino/wiki/Components)
 
 Flowchart
 
