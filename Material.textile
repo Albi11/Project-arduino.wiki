@@ -4,8 +4,10 @@
 1. +Arduino Uno+
 Is a microcontroller board, a platform based on hardware and software. It's been thought for artists, designers and everyone who is interested in the creation of interactive objects or environments. It has different inputs and outputs that can be analog or digital, depending on the elements we want to incorporate.
 
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/arduino.jpg!
 _We use the Arduino Uno as our basic element where we start to put elements and and where we control every element, it's where we send the code we've create._
+
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/arduino.jpg!
+
 
 
 
@@ -21,8 +23,10 @@ _In our project is the construction where we conect the elements with the jumper
 To connect Arduino Uno or any board with the USB female A port of your computer. 
 Cable lenght is approximately 178cm. 
 
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/cable.JPG!
 _It's use to charge the program code into the arduino_
+
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/cable.JPG!
+
 
 
 
@@ -30,9 +34,10 @@ _It's use to charge the program code into the arduino_
 
 4. +Jumpers+
 Jumper wires are used for making connections between items on your breadboard and your Arduino’s header pins. Use them to wire up all your circuits.
+_We use them to conect the elements between arduino and the Breadboard._
 
 !https://github.com/Albi11/Project-arduino/blob/master/fotos/jumpers.jpg!
-_We use them to conect the elements between arduino and the Breadboard._
+
 
 
 
@@ -48,9 +53,11 @@ _In our project we will use them for the Neopixels Leds (470Ω aproximately) and
 A proximity sensor is a sensor able to detect the presence of nearby objects without any physical contact.
 A proximity sensor often emits an electromagnetic field or a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal. 
 
+_We use the proximity sensor to control the brigthness of our leds._
+
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/distancia%20esquema.png!
 _Diagram to conect it and "Reference sensor":https://github.com/Albi11/Project-arduino/blob/master/fotos/sesnor%20distancia.jpg_
-_We use the proximity sensor to control the brigthness of our leds._
+
 
 
 
@@ -58,30 +65,32 @@ _We use the proximity sensor to control the brigthness of our leds._
 5. +Potentiometer+
 The potentiometer gives us a variable resistance as we are modifying the position. If it is completely closed we will get the maximum voltage, if we have it fully open, we will get 0 volts and if we have it in an intermediate position we will get a fraction of voltage. This behavior is called a voltage divider. We recieve values from 0 to 1023.
 
+_This element is used to change the colour, we'll decide the range of colours  so that means reduce the range of colours we want that our lamp gives._
+
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20esquema.png!
 _Diagram to conect it and "Reference potentiometer":https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro2.jpg_
-_This element is used to change the colour, we'll decide the range of colours  so that means reduce the range of colours we want that our lamp gives._
+
 
 
 
 6. +Softpot+
 The membrane potentiometer or Softpot is a type of variable resistance  with a thin and flexible form. It has a pressure-sensitive part where depending on where it is pressed, the resistence varies. We recieve values from 0 to 1023.
 
-!https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20lineal%20esquema.png!
-_Diagram to conect it and "Reference Softpot":https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro1.jpg:_
 _We want to use two softpots to control which part of the pixels of the leds are turn on, that menas that if we touch one any part of the membrane it will have to give the pixel we want. With this element we will turn on the light._
 
-
-
+!https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20lineal%20esquema.png!
+_Diagram to conect it and "Reference Softpot":https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro1.jpg:_
 
 
 
 7. +Leds RGB reference: WS2812B+
 This kind of leds allows you to access to each pixel individually. That means is it possible to vary the colour of each LED individually (the main difference between conventional RGB  that change the colour of all the leds simultaneously). This aspect gives the opportunity to make many combinations.
 
+_We are going to use the leds as the base of our product, we are going to add different sensors to regulate them._
+
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/leds%20esquema.png!
 _Diagram to conect it and "Reference leds":https://github.com/Albi11/Project-arduino/blob/master/fotos/leds.jpg_
-_We are going to use the leds as the base of our product, we are going to add different sensors to regulate them._
+
 
 
 
