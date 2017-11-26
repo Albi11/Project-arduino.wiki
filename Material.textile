@@ -14,8 +14,10 @@ _We use the Arduino Uno as our basic element where we start to put elements and 
 2. +Breadboard+
 Is the construction base for prototyping of electronics. It is useful for the creation of temporary prototypes and experimenting with circuit design.
 
-!https://github.com/Albi11/Project-arduino/blob/master/fotos/placa%20board.jpeg!
 _In our project is the construction where we conect the elements with the jumpers to the arduino._
+
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/placa%20board.jpeg!
+
 
 
 
