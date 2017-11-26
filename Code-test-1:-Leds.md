@@ -1,4 +1,4 @@
-!https://github.com/Albi11/Project-arduino/blob/master/circuitos/leds%20esquema.png!
+![](https://github.com/Albi11/Project-arduino/blob/master/circuitos/leds%20esquema.png)
 
 _This is how we connect the leds at the arduino._
 
