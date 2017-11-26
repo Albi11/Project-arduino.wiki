@@ -1,7 +1,9 @@
-Welcome to our arduino project, we are Quim Morató and Alba Abad. Here we are going to introduce all the information and the research of the project.
+Welcome to our arduino project!!
 
-The project is divided into the following phases. First, the phase of inspiration, ideation  and implementation.
+We are Quim Morató and Alba Abad, engineering students at Elisava University. Here we are going to introduce all the information and the research of our project.
+The objective of the challange is to create a product that interacts with the user and helped by Arduino. We present NOWA, an intuitive lamp that interacts easily.
 
+The project is divided into the following phases:
 ## INDEX
 **INSPIRATION**
 
