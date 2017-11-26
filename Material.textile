@@ -49,7 +49,7 @@ A proximity sensor is a sensor able to detect the presence of nearby objects wit
 A proximity sensor often emits an electromagnetic field or a beam of electromagnetic radiation (infrared, for instance), and looks for changes in the field or return signal. 
 
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/distancia%20esquema.png!
-_Diagram to conect it and_ "Reference sensor":https://github.com/Albi11/Project-arduino/blob/master/fotos/sesnor%20distancia.jpg
+_Diagram to conect it and "Reference sensor":https://github.com/Albi11/Project-arduino/blob/master/fotos/sesnor%20distancia.jpg_
 _We use the proximity sensor to control the brigthness of our leds._
 
 
@@ -59,8 +59,7 @@ _We use the proximity sensor to control the brigthness of our leds._
 The potentiometer gives us a variable resistance as we are modifying the position. If it is completely closed we will get the maximum voltage, if we have it fully open, we will get 0 volts and if we have it in an intermediate position we will get a fraction of voltage. This behavior is called a voltage divider. We recieve values from 0 to 1023.
 
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20esquema.png!
-_Diagram to conect it and_ 
-"Reference potentiometer":https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro2.jpg
+_Diagram to conect it and "Reference potentiometer":https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro2.jpg_
 _This element is used to change the colour, we'll decide the range of colours  so that means reduce the range of colours we want that our lamp gives._
 
 
@@ -69,7 +68,7 @@ _This element is used to change the colour, we'll decide the range of colours  s
 The membrane potentiometer or Softpot is a type of variable resistance  with a thin and flexible form. It has a pressure-sensitive part where depending on where it is pressed, the resistence varies. We recieve values from 0 to 1023.
 
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20lineal%20esquema.png!
-_Diagram to conect it and_ "Reference Softpot":https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro1.jpg:
+_Diagram to conect it and "Reference Softpot":https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro1.jpg:_
 _We want to use two softpots to control which part of the pixels of the leds are turn on, that menas that if we touch one any part of the membrane it will have to give the pixel we want. With this element we will turn on the light._
 
 
@@ -81,7 +80,7 @@ _We want to use two softpots to control which part of the pixels of the leds are
 This kind of leds allows you to access to each pixel individually. That means is it possible to vary the colour of each LED individually (the main difference between conventional RGB  that change the colour of all the leds simultaneously). This aspect gives the opportunity to make many combinations.
 
 !https://github.com/Albi11/Project-arduino/blob/master/circuitos/leds%20esquema.png!
-_Diagram to conect it and_ "Reference leds":https://github.com/Albi11/Project-arduino/blob/master/fotos/leds.jpg
+_Diagram to conect it and "Reference leds":https://github.com/Albi11/Project-arduino/blob/master/fotos/leds.jpg_
 _We are going to use the leds as the base of our product, we are going to add different sensors to regulate them._
 
 
