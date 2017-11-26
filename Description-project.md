@@ -16,7 +16,7 @@ FUNCTIONS SUM UP:
 - Turn on
 - Turn down
 - Intensity of light
-- Colour leds
+- Colour 
 - Choose which part do you need
 
 
