@@ -60,8 +60,7 @@ A proximity sensor often emits an electromagnetic field or a beam of electromagn
 
 _We use the proximity sensor to control the brigthness of our leds._
 
-!https://github.com/Albi11/Project-arduino/blob/master/circuitos/distancia%20esquema.png!
-_Diagram to conect it and "Reference sensor":https://github.com/Albi11/Project-arduino/blob/master/fotos/sesnor%20distancia.jpg_
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/sesnor%20distancia.jpg!
 
 
 
@@ -72,8 +71,7 @@ The potentiometer gives us a variable resistance as we are modifying the positio
 
 _This element is used to change the colour, we'll decide the range of colours  so that means reduce the range of colours we want that our lamp gives._
 
-!https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20esquema.png!
-_Diagram to conect it and "Reference potentiometer":https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro2.jpg_
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro2.jpg!
 
 
 
@@ -83,8 +81,7 @@ The membrane potentiometer or Softpot is a type of variable resistance  with a t
 
 _We want to use two softpots to control which part of the pixels of the leds are turn on, that menas that if we touch one any part of the membrane it will have to give the pixel we want. With this element we will turn on the light._
 
-!https://github.com/Albi11/Project-arduino/blob/master/circuitos/pot%20lineal%20esquema.png!
-_Diagram to conect it and "Reference Softpot":https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro1.jpg:_
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/potenciometro1.jpg!
 
 
 
@@ -93,8 +90,7 @@ This kind of leds allows you to access to each pixel individually. That means is
 
 _We are going to use the leds as the base of our product, we are going to add different sensors to regulate them._
 
-!https://github.com/Albi11/Project-arduino/blob/master/circuitos/leds%20esquema.png!
-_Diagram to conect it and "Reference leds":https://github.com/Albi11/Project-arduino/blob/master/fotos/leds.jpg_
+!https://github.com/Albi11/Project-arduino/blob/master/fotos/leds.jpg!
 
 
 
