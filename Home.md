@@ -5,7 +5,7 @@ The objective of the challange is to create a product with Arduino that has an i
 
 The project is divided into the following phases where you can see all the process we've been following:
 
-## INDEX
+## INDEX![](https://github.com/Albi11/Project-arduino/blob/master/fotos/prueba.png)
 **INSPIRATION**
 
 [Project ideas](https://github.com/Albi11/Project-arduino/wiki/Project-Ideas)
