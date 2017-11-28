@@ -35,8 +35,10 @@ Flowchart
 
 Final code
 
+Diagram
+
 Material prototype
 
 Prototype
 
-Video
+Videos
