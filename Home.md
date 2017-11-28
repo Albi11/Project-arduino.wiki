@@ -10,7 +10,7 @@ The project is divided into the following phases where you can see all the proce
 
 [Project ideas](https://github.com/Albi11/Project-arduino/wiki/Project-Ideas)
 
-[Description project](https://github.com/Albi11/Project-arduino/wiki/Description-project)
+[Project Description](https://github.com/Albi11/Project-arduino/wiki/Description-project)
 
 
 ***
