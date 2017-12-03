@@ -9,7 +9,7 @@ Here we can see how work this sensor
 ![](https://github.com/Albi11/Project-arduino/blob/master/fotos/sensor%20ultrasonico%20funcionamiento.jpg)
 
 
-This is the code of the sensor, we see that they use a formula to change the unities to cm, because we're talking about distances.
+This is the code of the sensor, we have copied the code and change some parts to make it better for our objective to see what happened with this code
 
 ````java
 const int EchoPin = 3;
@@ -55,7 +55,7 @@ int ping(int TriggerPin, int EchoPin) {
 ````
 
 
-And here we mixed Adafruit code with the lecture of the sensor:
+And here we mixed Adafruit code with the lecture of the sensor, we've taken a mix of both codes and we produce that one:
 
 ````java
 // NeoPixel Ring simple sketch (c) 2013 Shae Erisson
@@ -147,3 +147,6 @@ int ping(int TriggerPin, int EchoPin) {
    
 }
 ````
+Reference:
+* Adafruit library
+* sensor
