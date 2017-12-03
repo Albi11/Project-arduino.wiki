@@ -148,5 +148,5 @@ int ping(int TriggerPin, int EchoPin) {
 }
 ````
 Reference:
-* Adafruit library
+* Adafruit library https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
 * Proximity sensor https://www.luisllamas.es/medir-distancia-con-arduino-y-sensor-de-ultrasonidos-hc-sr04/
