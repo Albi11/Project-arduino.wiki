@@ -130,4 +130,6 @@ void loop() {
 
 ````
 
-https://forums.adafruit.com/viewtopic.php?f=47&t=41143
+References:
+* https://forums.adafruit.com/viewtopic.php?f=47&t=41143
+* Adafruit library
