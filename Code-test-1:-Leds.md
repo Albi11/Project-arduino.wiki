@@ -2,10 +2,6 @@
 
 _Connection diagram: This is how we connect the leds at the arduino._
 
-We've taken most parts of the code, referenced in:
-* Adafruit library https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
-* https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-use
-
 To start working with Neopixels we have to download a library from Adafruit and here he have an small explanation to understand the code that we import:
 
 ````java
@@ -190,6 +186,11 @@ void loop() {
   }
 }
 ````
+
+
+We've taken most parts of the code, referenced in:
+* Adafruit library https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
+* https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-use
 
 
 
