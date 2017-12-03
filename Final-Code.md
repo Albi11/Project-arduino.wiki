@@ -1,7 +1,7 @@
 We present our final code.
 We've take some parts of the code referenced in:
-* [Adafruit library](https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation)
-* 
+* Adafruit library https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
+* Proximity sensor https://www.luisllamas.es/medir-distancia-con-arduino-y-sensor-de-ultrasonidos-hc-sr04/
 ````java
 // NeoPixel Ring simple sketch (c) 2013 Shae Erisson
 // released under the GPLv3 license to match the rest of the AdaFruit NeoPixel library
