@@ -149,4 +149,4 @@ int ping(int TriggerPin, int EchoPin) {
 ````
 Reference:
 * Adafruit library
-* sensor
+* Proximity sensor https://www.luisllamas.es/medir-distancia-con-arduino-y-sensor-de-ultrasonidos-hc-sr04/
