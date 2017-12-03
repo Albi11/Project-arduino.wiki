@@ -33,7 +33,7 @@ Flowchart
 ***
 **IMPLEMENTATION**
 
-Final code
+[Final code](https://github.com/Albi11/Project-arduino/wiki/Final-Code)
 
 [Diagram](https://github.com/Albi11/Project-arduino/wiki/Diagram)
 
