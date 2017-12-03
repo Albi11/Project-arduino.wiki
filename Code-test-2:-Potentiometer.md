@@ -132,4 +132,4 @@ void loop() {
 
 References:
 * https://forums.adafruit.com/viewtopic.php?f=47&t=41143
-* Adafruit library
+* Adafruit library https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
