@@ -104,7 +104,7 @@ delay(100);
 ````
 
 
-We have detected a problem with this code using map: Potentiometer goes through 0 to 1023 but not in a proportionally way, in fact is an exponential one. FOr our idea, doesn't work. So, we've create our way instead of using map, just with intervals.
+We have detected a problem with this code using map: Potentiometer goes through 0 to 1023 but not in a proportionally way, in fact is an exponential one. For our idea, doesn't work. So, we've create our way instead of using map, just with intervals.
 
 ````java
 // NeoPixel Ring simple sketch (c) 2013 Shae Erisson
@@ -350,3 +350,6 @@ void loop() {
   Serial.println(pot2);
 }
 ````
+
+Reference:
+* Adafruit library
