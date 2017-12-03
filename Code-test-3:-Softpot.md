@@ -352,4 +352,4 @@ void loop() {
 ````
 
 Reference:
-* Adafruit library
+* Adafruit library https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
