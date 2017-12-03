@@ -100,7 +100,7 @@ void setup() {
     for (int i = 0; i < NUMPIXELS; i++) {
 
       // pixels.Color takes RGB values, from 0,0,0 up to 255,255,255
-      pixels.setPixelColor(i, pixels.Color(2, 2, 2)); // Moderately bright green color.
+      pixels.setPixelColor(i, pixels.Color(2, 2, 2)); 
 
       pixels.show(); // This sends the updated pixel color to the hardware.
 
@@ -112,7 +112,7 @@ void loop() {
   // For a set of NeoPixels the first NeoPixel is 0, second is 1, all the way up to the count of pixels minus one.
   int valor = digitalRead (boton);
 
-
+//we read the botton
   if ( valor ==HIGH){
     for (int i = 0; i < NUMPIXELS; i++) {
       pixels.setPixelColor(i, pixels.Color(0, 0, 0)); // Moderately bright green color.
