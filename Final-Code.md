@@ -1,5 +1,5 @@
 We present our final code.
-We've take some parts of the code referenced in:
+We've taken some parts of the code, referenced in:
 * Adafruit library https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
 * Proximity sensor https://www.luisllamas.es/medir-distancia-con-arduino-y-sensor-de-ultrasonidos-hc-sr04/
 ````java
