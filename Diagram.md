@@ -1,0 +1,1 @@
+![](https://github.com/Albi11/Project-arduino/blob/master/circuitos/diagrama_final.jpg)
