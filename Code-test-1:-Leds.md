@@ -60,7 +60,7 @@ setPixelColor() does not have an immediate effect on the LEDs. To “push” the
 Here we can see two different codes where we started to change Adafruit library sample:
 
 
-This code put the leds in a colour and when we click the botton the leds turn off 
+The next code put the leds in a colour and when we click the botton the leds turn off 
 
 ````java
 // NeoPixel Ring simple sketch (c) 2013 Shae Erisson
