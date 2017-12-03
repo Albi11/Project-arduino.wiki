@@ -14,31 +14,32 @@ Here we're going to introduce the evolution of the codes we've been though...
 First we wanted to understand the code for the pot and also apply the map function, we just take a led without Neopixels.
 
 ````java
-const int led = 7; // Conexión del LED al pin 5
+const int led = 7; // Connecting the LED to pin 7
 
-const int lectpot = A1; // Conexión del potenciómetro al pin A1
+const int lectpot = A1; // Connection of the potentiometer to pin A1
 
-int brillo; // Variable tomada de la lectura del pot
+int brillo; // Variable taken from reading the pot
 
-int intled; // Variable de salida del brillo
+int intled; // Brightness output variable
 
 void setup() {
 
-pinMode (led, OUTPUT); // Se difine el pin del LED como salida
+pinMode (led, OUTPUT); // The LED pin is defined as output
 
 Serial.begin(9600);
 }
 
 void loop() {
 
-brillo = analogRead (lectpot); // Lectura del valor del pot
+brillo = analogRead (lectpot); // Reading the value of the pot
 
-intled = map(brillo, 0, 1023, 0, 255); // Se escala la lectura del pot
+intled = map(brillo, 0, 1023, 0, 255); // The reading of the pot is scaled
 
-analogWrite (led, intled); // Selección pin de salida e intensidad
+analogWrite (led, intled); // Output pin selection and intensity
 delay(100);
 Serial.print(brillo);
 }
+
 
 ````
 
