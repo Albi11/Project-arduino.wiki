@@ -35,7 +35,7 @@ Flowchart
 
 Final code
 
-Diagram
+[Diagram](https://github.com/Albi11/Project-arduino/wiki/Diagram)
 
 Material prototype
 
