@@ -44,7 +44,7 @@ Serial.print(brillo);
 ````
 
 
-We also did the code with Neopixels in this case with intervals without map function to see the difference.
+We also did the code with Neopixels and with a formula we've copied to regulate intensity
 
 ````java
 #include <Adafruit_NeoPixel.h>
