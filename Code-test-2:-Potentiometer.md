@@ -132,3 +132,5 @@ val3=map(brillo,0,1023,0,4);
 
 
 ````
+
+https://forums.adafruit.com/viewtopic.php?f=47&t=41143
