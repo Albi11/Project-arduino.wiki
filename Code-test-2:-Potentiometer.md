@@ -95,11 +95,11 @@ int i;
 Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);
 
 int delayval = 500; // delay for half a second
-const int lectpot = A1; // Conexión del potenciómetro al pin A1
-int brillo; // Variable tomada de la lectura del pot
-int val1; // Variable de salida del brillo
-int val2; // Variable de salida del brillo
-int val3; // Variable de salida del brillo
+const int lectpot = A1; // Conection of the pot to the A1
+int brillo; // Variable from the pot lecture
+int val1; // Variable 
+int val2; // Variable 
+int val3; // Variable 
 
 
 void setup() {
@@ -110,26 +110,23 @@ void setup() {
   // End of trinket special code
 
   pixels.begin(); // This initializes the NeoPixel librar
- Serial.begin(9600);
-    }
+  Serial.begin(9600);
+}
 
 
 void loop() {
 
-  // For a set of NeoPixels the first NeoPixel is 0, second is 1, all the way up to the count of pixels minus one.
+  brillo = analogRead (lectpot); // read the val of the pot
+  val1 = map(brillo, 0, 1023, 222, 255);
+  val2 = map(brillo, 0, 1023, 0, 255);
+  val3 = map(brillo, 0, 1023, 0, 4);
 
-brillo = analogRead (lectpot); // Lectura del valor del pot
-val1 = map(brillo, 0, 1023, 222, 255); // Se escala la lectura del pot
-val2= map(brillo,0,1023,0,255);
-val3=map(brillo,0,1023,0,4);
-
-    for (int i = 0; i < NUMPIXELS; i++) {
-      pixels.setPixelColor(i, pixels.Color(val1, val2, val3)); // Moderately bright green color.
-      pixels.show(); // This sends the updated pixel color to the hardware.
-    }
-    Serial.print(brillo);
+  for (int i = 0; i < NUMPIXELS; i++) {
+    pixels.setPixelColor(i, pixels.Color(val1, val2, val3));
+    pixels.show(); // This sends the updated pixel color to the hardware.
+  }
+  Serial.print(brillo);
 }
-
 
 ````
 
