@@ -26,7 +26,7 @@ The project is divided into the following phases where you can see all the proce
 
 [Components](https://github.com/Albi11/Project-arduino/wiki/Components)
 
-![https://github.com/Albi11/Project-arduino/wiki/Flowchart](Flowchart)
+[Flowchart](https://github.com/Albi11/Project-arduino/wiki/Flowchart)
 
 [Code tests](https://github.com/Albi11/Project-arduino/wiki/Code-tests)
 
