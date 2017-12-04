@@ -41,4 +41,4 @@ The project is divided into the following phases where you can see all the proce
 
 Prototype
 
-Videos
+[Videos](https://github.com/Albi11/Project-arduino/wiki/Videos/_edit)
