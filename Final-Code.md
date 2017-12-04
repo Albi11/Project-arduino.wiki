@@ -3,16 +3,13 @@ We've taken some parts of the code, referenced in:
 * Adafruit library https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
 * Proximity sensor https://www.luisllamas.es/medir-distancia-con-arduino-y-sensor-de-ultrasonidos-hc-sr04/
 ````java
-// NeoPixel Ring simple sketch (c) 2013 Shae Erisson
-// released under the GPLv3 license to match the rest of the AdaFruit NeoPixel library
-
+// reference: AdaFruit NeoPixel library
 #include <Adafruit_NeoPixel.h>
 #ifdef __AVR__
 #include <avr/power.h>
 #endif
 
-// Which pin on the Arduino is connected to the NeoPixels?
-// On a Trinket or Gemma we suggest changing this to 1
+// Which pin on the Arduino is connected to the NeoPixels
 // Which pin we are going to use for the Neopixels
 #define PIN            6
 int i;
@@ -21,8 +18,6 @@ int i;
 #define NUMPIXELS      15
 
 // When we setup the NeoPixel library, we tell it how many pixels, and which pin to use to send signals.
-// Note that for older NeoPixel strips you might need to change the third parameter--see the strandtest
-// example for more information on possible values.
 Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);
 
 
@@ -195,6 +190,8 @@ int ping(int TriggerPin, int EchoPin) {
   distanceCm = duration * 10 / 292 / 2;  //we convert to distance, in cm
   return distanceCm;
 }
+
+
 
 
 
