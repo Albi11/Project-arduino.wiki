@@ -73,65 +73,65 @@ void loop() {
 
   //There are 15 intervals to separate the values we recieved from the softpot (0-1023), and the same action for the second softpot.
   //Inside each interval we save on the vector we've created the value 1 or 0, if is 1 it means it has to light up
-  if (pot > 10 && pot < 18) { vector [0] = 1; vector [30] = 1; }
+  if (pot > 10 && pot < 50) { vector [0] = 1; vector [30] = 1; }
 
-  else if (pot > 19 && pot < 47) { vector [1] = 1; vector [31] = 1; }
+  else if (pot > 50 && pot < 100) { vector [1] = 1; vector [31] = 1; }
 
-  else if (pot > 48 && pot < 69) { vector [2] = 1; vector [32] = 1; }
+  else if (pot > 100 && pot < 150) { vector [2] = 1; vector [32] = 1; }
 
-  else if (pot > 69 && pot < 84) { vector [3] = 1; vector [33] = 1; }
+  else if (pot > 150 && pot < 200) { vector [3] = 1; vector [33] = 1; }
 
-  else if (pot > 84 && pot < 100) { vector [4] = 1; vector [34] = 1; }
+  else if (pot > 200 && pot < 250) { vector [4] = 1; vector [34] = 1; }
 
-  else if (pot > 100 && pot < 113) { vector [5] = 1; vector [35] = 1; }
+  else if (pot > 250 && pot < 300) { vector [5] = 1; vector [35] = 1; }
 
-  else if (pot > 113 && pot < 129) { vector [6] = 1; vector [36] = 1; }
+  else if (pot > 300 && pot < 350) { vector [6] = 1; vector [36] = 1; }
 
-  else if (pot > 129 && pot < 147) { vector [7] = 1; vector [37] = 1; }
+  else if (pot > 350 && pot < 400) { vector [7] = 1; vector [37] = 1; }
 
-  else if (pot > 147 && pot < 170) { vector [8] = 1; vector [38] = 1; }
+  else if (pot > 400 && pot < 450) { vector [8] = 1; vector [38] = 1; }
 
-  else if (pot > 170 && pot < 195) { vector [9] = 1; vector [39] = 1; }
+  else if (pot > 450 && pot < 500) { vector [9] = 1; vector [39] = 1; }
 
-  else if (pot > 195 && pot < 235) { vector [10] = 1; vector [40] = 1; }
+  else if (pot > 500 && pot < 550) { vector [10] = 1; vector [40] = 1; }
 
-  else if (pot > 235 && pot < 291) { vector [11] = 1; vector [41] = 1; }
+  else if (pot > 550 && pot < 600) { vector [11] = 1; vector [41] = 1; }
 
-  else if (pot > 291 && pot < 382) { vector [12] = 1; vector [42] = 1; }
+  else if (pot > 600 && pot < 700) { vector [12] = 1; vector [42] = 1; }
 
-  else if (pot > 382 && pot < 515) {vector [13] = 1; vector [43] = 1; }
+  else if (pot > 700 && pot < 800) {vector [13] = 1; vector [43] = 1; }
 
-  else if (pot > 515 && pot < 822) { vector [14] = 1; vector [44] = 1; }
+  else if (pot > 800 && pot < 1000) { vector [14] = 1; vector [44] = 1; }
 
-  if (pot2 > 10 && pot2 < 18) { vector [15] = 1; vector [45] = 1; }
+  if (pot2 > 10 && pot2 < 50) { vector [15] = 1; vector [45] = 1; }
 
-  else if (pot2 > 19 && pot2 < 47) { vector [16] = 1; vector [46] = 1; }
+  else if (pot2 > 50 && pot2 < 100) { vector [16] = 1; vector [46] = 1; }
 
-  else if (pot2 > 48 && pot2 < 69) { vector [17] = 1; vector [47] = 1; }
+  else if (pot2 > 100 && pot2 < 150) { vector [17] = 1; vector [47] = 1; }
 
-  else if (pot2 > 69 && pot2 < 84) { vector [18] = 1; vector [48] = 1; }
+  else if (pot2 > 150 && pot2 < 200) { vector [18] = 1; vector [48] = 1; }
 
-  else if (pot2 > 84 && pot2 < 100) { vector [19] = 1; vector [49] = 1; }
+  else if (pot2 > 200 && pot2 < 250) { vector [19] = 1; vector [49] = 1; }
 
-  else if (pot2 > 100 && pot2 < 113) { vector [20] = 1; vector [50] = 1; }
+  else if (pot2 > 250 && pot2 < 300) { vector [20] = 1; vector [50] = 1; }
 
-  else if (pot2 > 113 && pot2 < 129) { vector [21] = 1; vector [51] = 1; }
+  else if (pot2 > 300 && pot2 < 350) { vector [21] = 1; vector [51] = 1; }
 
-  else if (pot2 > 129 && pot2 < 147) { vector [22] = 1; vector [52] = 1; }
+  else if (pot2 > 350 && pot2 < 400) { vector [22] = 1; vector [52] = 1; }
 
-  else if (pot2 > 147 && pot2 < 170) { vector [23] = 1; vector [53] = 1; }
+  else if (pot2 > 400 && pot2 < 450) { vector [23] = 1; vector [53] = 1; }
 
-  else if (pot2 > 170 && pot2 < 195) { vector [24] = 1; vector [54] = 1; }
+  else if (pot2 > 450 && pot2 < 500) { vector [24] = 1; vector [54] = 1; }
 
-  else if (pot2 > 195 && pot2 < 235) { vector [25] = 1; vector [55] = 1; }
+  else if (pot2 > 500 && pot2 < 550) { vector [25] = 1; vector [55] = 1; }
 
-  else if (pot2 > 235 && pot2 < 291) { vector [26] = 1; vector [56] = 1; }
+  else if (pot2 > 550 && pot2 < 600) { vector [26] = 1; vector [56] = 1; }
 
-  else if (pot2 > 291 && pot2 < 382) { vector [27] = 1; vector [57] = 1; }
+  else if (pot2 > 600 && pot2 < 700) { vector [27] = 1; vector [57] = 1; }
 
-  else if (pot2 > 382 && pot2 < 515) { vector [28] = 1; vector [58] = 1; }
+  else if (pot2 > 700 && pot2 < 800) { vector [28] = 1; vector [58] = 1; }
 
-  else if (pot2 > 515 && pot2 < 822) { vector [29] = 1; vector [59] = 1; }
+  else if (pot2 > 800 && pot2 < 1000) { vector [29] = 1; vector [59] = 1; }
   
   Serial.println("pot:" );
   Serial.println(pot);
@@ -190,6 +190,9 @@ int ping(int TriggerPin, int EchoPin) {
   distanceCm = duration * 10 / 292 / 2;  //we convert to distance, in cm
   return distanceCm;
 }
+
+
+
 
 
 
