@@ -41,7 +41,7 @@ The project is divided into the following phases where you can see all the proce
 
 [Material prototype](https://github.com/Albi11/Project-arduino/wiki/Material-prototype)
 
-Prototype
+[Gallery Prototype](https://github.com/Albi11/Project-arduino/wiki/Gallery-prototype)
 
 [Videos](https://github.com/Albi11/Project-arduino/wiki/Videos)
 
