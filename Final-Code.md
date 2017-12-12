@@ -15,7 +15,7 @@ We've taken some parts of the code, referenced in:
 int i;
 
 // How many NeoPixels are attached to the Arduino? Our quantity is 60
-#define NUMPIXELS      15
+#define NUMPIXELS      60
 
 // When we setup the NeoPixel library, we tell it how many pixels, and which pin to use to send signals.
 Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);
@@ -170,6 +170,7 @@ void loop() {
   for (int i = 0; i < NUMPIXELS; i++) { //this for goes through all the pixels and paints the ones that have a 1 in the variable vector, that means the ones that we've turn on with the softpots
     if (vector[i] == 1) {
       pixels.setPixelColor(i, (val1 * val / 255) , (val2 * val / 255), (val3 * val / 255)); //formula that gives the colour we want with the intensity we've chosen
+      pixels.show();
     }
   }
 }
@@ -190,6 +191,8 @@ int ping(int TriggerPin, int EchoPin) {
   distanceCm = duration * 10 / 292 / 2;  //we convert to distance, in cm
   return distanceCm;
 }
+
+
 
 
 
