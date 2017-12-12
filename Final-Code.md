@@ -103,35 +103,35 @@ void loop() {
 
   else if (pot > 800 && pot < 1000) { vector [14] = 1; vector [44] = 1; }
 
-  if (pot2 > 10 && pot2 < 50) { vector [15] = 1; vector [45] = 1; }
+  if (pot2 > 10 && pot2 < 50) { vector [29] = 1; vector [59] = 1; }
 
-  else if (pot2 > 50 && pot2 < 100) { vector [16] = 1; vector [46] = 1; }
+  else if (pot2 > 50 && pot2 < 100) { vector [28] = 1; vector [58] = 1; }
 
-  else if (pot2 > 100 && pot2 < 150) { vector [17] = 1; vector [47] = 1; }
+  else if (pot2 > 100 && pot2 < 150) { vector [27] = 1; vector [57] = 1; }
 
-  else if (pot2 > 150 && pot2 < 200) { vector [18] = 1; vector [48] = 1; }
+  else if (pot2 > 150 && pot2 < 200) { vector [26] = 1; vector [56] = 1; }
 
-  else if (pot2 > 200 && pot2 < 250) { vector [19] = 1; vector [49] = 1; }
+  else if (pot2 > 200 && pot2 < 250) { vector [25] = 1; vector [55] = 1; }
 
-  else if (pot2 > 250 && pot2 < 300) { vector [20] = 1; vector [50] = 1; }
+  else if (pot2 > 250 && pot2 < 300) { vector [24] = 1; vector [54] = 1; }
 
-  else if (pot2 > 300 && pot2 < 350) { vector [21] = 1; vector [51] = 1; }
+  else if (pot2 > 300 && pot2 < 350) { vector [23] = 1; vector [53] = 1; }
 
   else if (pot2 > 350 && pot2 < 400) { vector [22] = 1; vector [52] = 1; }
 
-  else if (pot2 > 400 && pot2 < 450) { vector [23] = 1; vector [53] = 1; }
+  else if (pot2 > 400 && pot2 < 450) { vector [21] = 1; vector [51] = 1; }
 
-  else if (pot2 > 450 && pot2 < 500) { vector [24] = 1; vector [54] = 1; }
+  else if (pot2 > 450 && pot2 < 500) { vector [20] = 1; vector [50] = 1; }
 
-  else if (pot2 > 500 && pot2 < 550) { vector [25] = 1; vector [55] = 1; }
+  else if (pot2 > 500 && pot2 < 550) { vector [19] = 1; vector [49] = 1; }
 
-  else if (pot2 > 550 && pot2 < 600) { vector [26] = 1; vector [56] = 1; }
+  else if (pot2 > 550 && pot2 < 600) { vector [18] = 1; vector [48] = 1; }
 
-  else if (pot2 > 600 && pot2 < 700) { vector [27] = 1; vector [57] = 1; }
+  else if (pot2 > 600 && pot2 < 700) { vector [17] = 1; vector [47] = 1; }
 
-  else if (pot2 > 700 && pot2 < 800) { vector [28] = 1; vector [58] = 1; }
+  else if (pot2 > 700 && pot2 < 800) { vector [16] = 1; vector [46] = 1; }
 
-  else if (pot2 > 800 && pot2 < 1000) { vector [29] = 1; vector [59] = 1; }
+  else if (pot2 > 800 && pot2 < 1000) { vector [15] = 1; vector [45] = 1; }
   
   Serial.println("pot:" );
   Serial.println(pot);
@@ -191,6 +191,7 @@ int ping(int TriggerPin, int EchoPin) {
   distanceCm = duration * 10 / 292 / 2;  //we convert to distance, in cm
   return distanceCm;
 }
+
 
 
 
